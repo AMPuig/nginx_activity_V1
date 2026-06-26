@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puig's site</title>
+
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+
+    <a href="about_me.html" title="Go to the contact page">Contact page</a>
+
+    <br><br>
+
+
+    <h1 id="mainHeading">From Waiter to IT Consultant</h1>
+    <h2>A real story about changing careers in your 30s</h2>
+    
+    <p>My name is Alejandro, and a few years ago I was managing a restaurant in Dublin.
+        Today I work as an Associate IT Consultant. This blog is about that journey.</p>
+        
+    <p>It was not easy. I studied a Higher Diploma in Computer Science while working full time.</p>
+
+    <h3>Why I decided to study Computer Science and how I landed a job in tech</h3>
+
+    <p>
+    Two things motivated me to make this change: building solutions 
+    and customer service. In hospitality I learned how to listen to people 
+    and solve their problems. In tech, I do exactly the same, but with code.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600"
+    alt="Person coding on a laptop" 
+    title="My journey into tech"
+    style="width: 50%;"><br>
+
+     <button onclick="changeColor()">Change Text Color</button>
+     <button onclick="changeBackground()">Change Background</button>
+     <button onclick="changeFontSize()">Change Font Size</button>
+     <button onclick="changeFontStyle()">Change Font Style</button>
+
+    <form onsubmit="return runForm()">
+    <label for="fname">First Name</label><br>
+    <input type="text" id="fname" value=""><br>
+
+    <label for="lname">Last Name</label><br>
+    <input type="text" id="lname" value=""><br>
+
+    <label for="email">Email</label><br>
+    <input type="text" id="email" value=""><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+<form>
+  <p>What is your age range?</p>
+
+  <input type="radio" id="age1" name="ageRange" value="16-17">
+  <label for="age1">16-17</label><br>
+
+  <input type="radio" id="age2" name="ageRange" value="18-20">
+  <label for="age2">18-20</label><br>
+
+  <input type="radio" id="age3" name="ageRange" value="21-22">
+  <label for="age3">21-22</label><br>
+
+  <input type="radio" id="age4" name="ageRange" value="23+">
+  <label for="age4">23+</label><br><br>
+
+  <button type="button" onclick="checkWage()">Check Minimum Wage</button>
+  <p id="wageResult"></p>
+</form>
+
+<input type="checkbox" id="toggleCheckbox" onclick="toggleContent()">
+<label for="toggleCheckbox">Show/Hide extra content</label>
+
+<input type="checkbox" id="themeCheckbox" onclick="toggleTheme()">
+<label for="themeCheckbox">Dark Mode</label>
+
+
+
+
+<div id="extraContent">
+  <h2>Did you know?</h2>
+  <p>The skills I used every night as a restaurant manager: staying calm under pressure, 
+  multitasking, and reading what people need before they ask, turned out to be exactly 
+  what I needed for debugging code and working in an agile team. Hospitality didn't 
+  prepare me for tech by accident; it prepared me directly.</p>
+</div>
+
+
+<button type="button" onclick="toggleBlogPost()">Post your story</button>
+
+<div id="blogPostSection" hidden>    
+    <label for="blogName">Name</label><br>
+    <input type="text" id="blogName"><br>
+
+    <label for="blogTitle">Title</label><br>
+    <input type="text" id="blogTitle"><br>
+
+    <label for="blogBody">Body</label><br>
+    <input type="text" id="blogBody"><br>
+
+    <label for="blogDate">Date</label><br>
+    <input type="date" id="blogDate"><br>
+
+    <button type="button" onClick ="addPost()">Post your story</button>
+
+</div>
+
+
+
+    <div id="blogContainer"></div>
+
+</body>
+
+</html>
