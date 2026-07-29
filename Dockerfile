@@ -1,4 +1,4 @@
-FROM nginx:alpine
+FROM docker.io/library/nginx:alpine
 
 # Remove default nginx welcome page
 RUN rm -rf /usr/share/nginx/html/*
